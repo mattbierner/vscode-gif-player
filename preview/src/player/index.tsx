@@ -50,10 +50,12 @@ export function GifPlayer(props: GifPlayerProps) {
                     }
                 case 'nextFrame':
                     {
+                        props.dispatch(new actions.TogglePlay(false));
                         return props.dispatch(new actions.SetFrame((stateRef.current?.frame ?? 0) + 1));
                     }
                 case 'previousFrame':
                     {
+                        props.dispatch(new actions.TogglePlay(false));
                         return props.dispatch(new actions.SetFrame((stateRef.current?.frame ?? 0) - 1));
                     }
             }

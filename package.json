@@ -1,19 +1,19 @@
 {
-	"name": "gif-player",
-	"displayName": "Gif Player",
+	"name": "gif-player-plus",
+	"displayName": "Gif Player Plus",
 	"description": "Add a play/pause button and a scrubber for controlling gif playback.",
-	"publisher": "bierner",
-	"version": "0.0.2",
+	"publisher": "nocnokneo",
+	"version": "0.0.4",
 	"icon": "design/logo.png",
 	"galleryBanner": {
 		"color": "#353535",
 		"theme": "dark"
 	},
 	"repository": {
-		"url": "https://github.com/mattbierner/vscode-gif-player.git"
+		"url": "https://github.com/nocnokneo/vscode-gif-player.git"
 	},
 	"bugs": {
-		"url": "https://github.com/mattbierner/vscode-gif-player/issues"
+		"url": "https://github.com/nocnokneo/vscode-gif-player/issues"
 	},
 	"engines": {
 		"vscode": "^1.47.0"
@@ -62,15 +62,18 @@
 		"keybindings": [
 			{
 				"command": "gifPlayer.togglePlay",
-				"key": "space"
+				"key": "space",
+				"when": "gifPlayerActive && editorFocus"
 			},
 			{
 				"command": "gifPlayer.nextFrame",
-				"key": "right"
+				"key": "right",
+				"when": "gifPlayerActive && editorFocus"
 			},
 			{
 				"command": "gifPlayer.previousFrame",
-				"key": "left"
+				"key": "left",
+				"when": "gifPlayerActive && editorFocus"
 			}
 		],
 		"menus": {
@@ -107,8 +110,8 @@
 		"compile": "tsc -p ./",
 		"lint": "eslint src --ext ts ; eslint preview --ext ts",
 		"watch": "tsc -watch -p ./",
-		"build-preview": "cd preview ; webpack",
-		"build-preview:prod": "cd preview ; webpack --env.production"
+		"build-preview": "cd preview ; NODE_OPTIONS=--openssl-legacy-provider webpack",
+		"build-preview:prod": "cd preview ; NODE_OPTIONS=--openssl-legacy-provider webpack --env.production"
 	},
 	"devDependencies": {
 		"@types/glob": "^7.1.1",
