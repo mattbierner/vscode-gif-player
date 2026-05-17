@@ -16,13 +16,19 @@ Adds a play/pause button and a scrubber for controlling gif playback
 
 ## Commands
 
-- `gifPlayer.togglePlay` — Toggles if the gif is playing or paused. Defaults keybinding: <kbd>space</kbd>
+- `gifPlayer.togglePlay` — Toggles if the gif is playing or paused.
 
-- `gifPlayer.nextFrame` — Go to the next frame in the gif. Defaults keybinding: <kbd>right</kbd>
+- `gifPlayer.nextFrame` — Go to the next frame in the gif.
 
-- `gifPlayer.previousFrame` — Go to the previous frame in the gif. Defaults keybinding: <kbd>left</kbd>
+- `gifPlayer.previousFrame` — Go to the previous frame in the gif.
 
-Note that these keybindings are only active when you are focused on the Gif Player editor.
+## Keyboard Controls
+
+When the Gif Player editor has keyboard focus:
+
+- <kbd>space</kbd> toggles if the gif is playing or paused.
+- <kbd>right</kbd> goes to the next frame.
+- <kbd>left</kbd> goes to the previous frame.
 
 ## Disabling Gif Player as the default editor
 
