@@ -59,20 +59,6 @@
 				"enablement": "gifPlayerActive"
 			}
 		],
-		"keybindings": [
-			{
-				"command": "gifPlayer.togglePlay",
-				"key": "space"
-			},
-			{
-				"command": "gifPlayer.nextFrame",
-				"key": "right"
-			},
-			{
-				"command": "gifPlayer.previousFrame",
-				"key": "left"
-			}
-		],
 		"menus": {
 			"commandPalette": [
 				{
